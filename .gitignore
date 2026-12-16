@@ -1,0 +1,13 @@
+.env
+token.json
+credentials.json
+
+__pycache__/
+*.pyc
+*.pyo
+
+vault/
+workspace/
+
+.vscode/
+.idea/
